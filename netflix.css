@@ -1,0 +1,270 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");.img 
+body, h1, h2, p {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: black;
+  color: white;
+}
+
+.hero {
+  background-image: url('net.background.jpg');
+  background-position: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  font-size: 45px;
+  font-weight: bold;
+  font-family:'sans-serif';
+  color: red;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  background-color: transparent;
+  border: 1px solid #999;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sign-in {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Hero Content */
+.over {
+  position: relative;
+  text-align: center;
+  max-width: 800px;
+  margin: 100px auto 0;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.email-form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.email-form input {
+  padding: 15px;
+  font-size: 16px;
+  width: 300px;
+  max-width: 100%;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(30, 30, 30, 0.7);
+  color: white;
+  outline: none;
+}
+
+.email-form button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.t{padding-left: 220px;}
+
+.pic{
+  display: flex;
+  text-align: center;
+  padding-left: 120px;
+  gap: 30px;
+
+} 
+.pic>i{
+ padding-top:100px;
+  font-size: 50px;
+}
+
+.s{padding-left: 210px;
+  padding-top: 15px;}
+.side{
+  display: flex;
+  gap: 50PX;
+  padding-top: 15PX;
+  padding-left: 180PX;
+}
+
+    .card {
+      width: 200px;
+      height: 200px;
+      background: linear-gradient(to bottom, #0f0f1a, #1c0d1c);
+      color: white;
+      border-radius: 15px;
+      padding: 30px;
+    }
+
+    .card h2 {
+      font-size: 22px;
+    }
+
+    .card>p{
+      padding-top: 20px;
+    }
+     .card i{
+       padding-top:100px;
+       font-size: 50px;
+       padding-left:140px;
+     }
+
+     .f{
+      padding-left: 200px;
+     }
+
+     .b{
+      font-size:20px ;
+      display: flex;
+      background-color: rgb(2, 27, 19);
+      height: 80px;
+      width: 80%;
+      margin-left:11%;
+      padding-left: 5dvh;
+      margin-bottom: 15px;
+     }
+     .b>h2{
+     padding-left: 800px; 
+     padding-top: 20px;
+     }
+
+     .b>h21{
+     padding-left: 650px; 
+     padding-top: 20px;
+     font-size: 33px;
+     }
+     .b>h22{
+     padding-left: 760px; 
+     padding-top: 20px;
+     font-size: 33px;
+     }
+    .b>h23{
+     padding-left: 790px; 
+     padding-top: 20px;
+     font-size: 33px;
+     }
+     .b>h24{
+     padding-left: 660px; 
+     padding-top: 20px;
+     font-size: 33px;
+     }
+     .b>h25{
+     padding-left: 710px; 
+     padding-top: 20px;
+     font-size: 33px;
+     }
+
+     .form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form input {
+  padding: 15px;
+  font-size: 16px;
+  width: 530px;
+  height: 32px;
+  max-width: 100%;
+  border: none;
+  border-radius: 3px;
+  background-color: rgba(30, 30, 30, 0.7);
+  color: white;
+  outline: none;
+}
+
+.form button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;}
+
+ .k{ padding-left: 200px;
+ }
+
+  .un{
+    display: flex;
+    gap: 150px;
+   padding-left: 200px;
+  }
+
+.ons{
+  background-color: transparent;
+  border: 1px solid #999;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-left: 200px;
+}
+
+
+.si{
+  padding-left: 200px;
+}
+.si>h6>u{
+  color:blue;
+}
